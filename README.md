@@ -6,6 +6,7 @@ leetcode testing
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Divyam895/leetcode-temp/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyam895/leetcode-temp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Divyam895/leetcode-temp/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Divyam895/leetcode-temp/tree/master/0219-contains-duplicate-ii) |
@@ -37,6 +38,7 @@ leetcode testing
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Divyam895/leetcode-temp/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyam895/leetcode-temp/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Divyam895/leetcode-temp/tree/master/0509-fibonacci-number) |
 ## Prefix Sum
@@ -203,10 +205,12 @@ leetcode testing
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Divyam895/leetcode-temp/tree/master/0042-trapping-rain-water) |
 | [0654-maximum-binary-tree](https://github.com/Divyam895/leetcode-temp/tree/master/0654-maximum-binary-tree) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Divyam895/leetcode-temp/tree/master/0042-trapping-rain-water) |
 | [0654-maximum-binary-tree](https://github.com/Divyam895/leetcode-temp/tree/master/0654-maximum-binary-tree) |
 ## Cartesian Tree
 |  |
@@ -216,4 +220,8 @@ leetcode testing
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Divyam895/leetcode-temp/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Divyam895/leetcode-temp/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
